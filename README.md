@@ -1,3 +1,5 @@
+Lien gitlab : https://gitlab.info.iut-tlse3.fr/lcm4857a/miniprojet
+
 Validateur d'Adresse IP et Masque CIDR et Calculateur de Réseau
 Objectif
 Cette application est conçue pour valider les adresses IP et les masques CIDR, déterminer la classe de l'adresse IP, et calculer les adresses de réseau et d'hôte en fonction de l'entrée fournie. Le programme s'assure que l'entrée est au bon format, puis effectue diverses opérations pour décoder et analyser l'adresse IP.
