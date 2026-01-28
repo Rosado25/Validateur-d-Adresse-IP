@@ -4,7 +4,7 @@ Objectif
 Cette application valide les adresses IP et les masques CIDR, détermine la classe des adresses IP, et calcule les adresses de réseau et d'hôte à partir des entrées fournies.
 
 ## Auteurs
-Mathis Lacrampe
+Mathis Lacrampe et
 Alexandre Valente Rosado
 Lien du dépôt GIT : https://gitlab.info.iut-tlse3.fr/lcm4857a/miniprojet
 
